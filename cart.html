@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your cart – Threads &amp; More</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/cart-drawer.css">
+  <link rel="stylesheet" href="css/cart.css">
+</head>
+<body data-nav="">
+  <div data-header></div>
+  <main class="cart">
+    <div class="cart__head">
+      <h1 class="cart__h1" tabindex="-1">Your cart</h1>
+      <a class="cart__cont t-button u-underline only-desk" href="bundles.html">Continue shopping</a>
+      <p class="t-small c-muted only-mob" data-count-label></p>
+    </div>
+    <div data-cart-root></div>
+  </main>
+
+  <!-- Figma 58:3715 "Complete your project" (desktop only). Static: Quick add shows a toast. -->
+  <section class="cart-recs only-desk" data-recs>
+    <div class="cart-recs__in">
+      <h2 class="t-h2">Complete your project</h2>
+      <div class="cart-recs__row">
+        <article class="rec">
+          <img class="rec__img" src="assets/img/cart/rec-1.jpg" alt="Vardhman Cotone DK yarn">
+          <div class="rec__info">
+            <p class="t-label c-muted">Vardhman</p>
+            <p class="t-base">Cotone DK Cotton-Acrylic, 100 g</p>
+            <p class="rec__price"><span class="t-price">₹125</span><s class="t-small c-muted">₹150</s></p>
+            <div class="rec__sw"><img src="assets/img/cart/swatch-1.svg" alt=""><img src="assets/img/cart/swatch-2.svg" alt=""><img src="assets/img/cart/swatch-3.svg" alt=""><img src="assets/img/cart/swatch-4.svg" alt=""><span class="t-small c-muted">+2</span></div>
+          </div>
+          <button type="button" class="btn btn--outline btn--block" data-soon-add>Quick add</button>
+        </article>
+        <article class="rec">
+          <img class="rec__img" src="assets/img/cart/rec-2.jpg" alt="Shilpa Super Soft Cotton, variegated">
+          <div class="rec__info">
+            <p class="t-label c-muted">Shilpa</p>
+            <p class="t-base">Super Soft Cotton, Variegated</p>
+            <p class="rec__price"><span class="t-price">₹210</span><s class="t-small c-muted">₹250</s></p>
+            <div class="rec__sw"><img src="assets/img/cart/swatch-1.svg" alt=""><img src="assets/img/cart/swatch-2.svg" alt=""><img src="assets/img/cart/swatch-3.svg" alt=""><img src="assets/img/cart/swatch-4.svg" alt=""><span class="t-small c-muted">+6</span></div>
+          </div>
+          <button type="button" class="btn btn--outline btn--block" data-soon-add>Quick add</button>
+        </article>
+        <article class="rec">
+          <img class="rec__img" src="assets/img/cart/rec-3.jpg" alt="Crochet hook set">
+          <div class="rec__info">
+            <p class="t-label c-muted">Threads &amp; More</p>
+            <p class="t-base">Crochet hook set</p>
+            <p class="rec__price"><span class="t-price">₹249</span><s class="t-small c-muted">₹399</s></p>
+            <div class="rec__sw"><img src="assets/img/cart/swatch-1.svg" alt=""><img src="assets/img/cart/swatch-2.svg" alt=""><img src="assets/img/cart/swatch-3.svg" alt=""><img src="assets/img/cart/swatch-4.svg" alt=""></div>
+          </div>
+          <button type="button" class="btn btn--outline btn--block" data-soon-add>Quick add</button>
+        </article>
+        <article class="rec">
+          <img class="rec__img" src="assets/img/cart/rec-4.jpg" alt="Vardhman Magnus Acrowool yarn">
+          <div class="rec__info">
+            <p class="t-label c-muted">Vardhman</p>
+            <p class="t-base">Magnus Acrowool Yarn, 100 g</p>
+            <p class="rec__price"><span class="t-price">₹120</span><s class="t-small c-muted">₹200</s></p>
+            <div class="rec__sw"><img src="assets/img/cart/swatch-1.svg" alt=""><img src="assets/img/cart/swatch-2.svg" alt=""><img src="assets/img/cart/swatch-3.svg" alt=""><img src="assets/img/cart/swatch-4.svg" alt=""><span class="t-small c-muted">+22</span></div>
+          </div>
+          <button type="button" class="btn btn--outline btn--block" data-soon-add>Quick add</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <div data-footer></div>
+
+  <!-- Figma 58:4199 mobile sticky checkout -->
+  <div class="cart-sticky only-mob" data-sticky hidden>
+    <div class="cart-sticky__total"><span class="t-small c-muted">Estimated total</span><span class="t-h3" data-sticky-total></span></div>
+    <button type="button" class="btn btn--primary btn--block" data-checkout>Check out</button>
+  </div>
+
+  <script src="js/cart.js"></script>
+  <script src="js/cart-drawer.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/cart-page.js"></script>
+</body>
+</html>

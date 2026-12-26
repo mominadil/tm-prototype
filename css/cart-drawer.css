@@ -1,0 +1,53 @@
+/* Cart drawer (Figma 58:4137 inside overlay 68:5007) + shared line-item pieces (.ci*) reused by the cart page.
+   Injected at runtime by js/cart-drawer.js. */
+
+/* ---- Shared line item ---- */
+.ci { display: flex; gap: 14px; align-items: flex-start; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+.ci__thumb { flex: none; background: var(--bg-white); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+.ci__thumb img { width: 80px; height: 80px; object-fit: cover; border-radius: 16px; }
+.ci__text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.ci__top { display: flex; gap: 10px; align-items: flex-start; font: 500 16px/1.3 var(--font-ui); }
+.ci__title { flex: 1; min-width: 0; }
+.ci__price { display: flex; flex-direction: column; align-items: flex-end; white-space: nowrap; }
+.ci__price s, .cart-line__total s, .cart-line__each s { font: 400 14px/1.45 var(--font-ui); color: var(--muted); }
+.ci__var { font: 400 14px/1.45 var(--font-ui); color: var(--muted); }
+.ci__qtyrow { display: flex; gap: 14px; align-items: center; white-space: nowrap; }
+
+.ci-qty { display: inline-flex; align-items: center; gap: 14px; padding: 6px 10px; background: var(--bg-white); border: 1px solid var(--line); border-radius: 999px; font: 400 16px/1.5 var(--font-ui); }
+.ci-qty button { width: 16px; line-height: 1.5; text-align: center; }
+.ci-qty span { min-width: 10px; text-align: center; font-weight: 500; line-height: 1.3; }
+.ci-remove { font: 400 14px/1.45 var(--font-ui); color: var(--muted); text-decoration: underline; text-underline-position: from-font; }
+
+.ci-parts { font: 400 14px/1.45 var(--font-ui); }
+.ci-parts summary { cursor: pointer; color: var(--ink); font-weight: 500; width: max-content; }
+.ci-parts ul { margin: 6px 0 0; padding: 8px 12px; list-style: none; background: var(--bg-white); border: 1px solid var(--line); border-radius: 12px; display: flex; flex-direction: column; gap: 4px; color: var(--muted); }
+.ci-parts li { display: flex; justify-content: space-between; gap: 12px; }
+.ci-parts__v { flex: none; display: inline-flex; align-items: center; gap: 4px; color: var(--ink); }
+.ci-parts__v svg { color: var(--sage); }
+
+.ci-ship { display: flex; flex-direction: column; gap: 8px; padding: 12px 14px; background: var(--bg-panel); border-radius: 16px; font: 400 14px/1.45 var(--font-ui); }
+.ci-ship__bar { height: 6px; background: var(--line); border-radius: 999px; overflow: hidden; }
+.ci-ship__bar span { display: block; height: 100%; background: var(--sage); border-radius: 999px; transition: width .3s; }
+
+.ci-empty { display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; padding: 40px 8px; }
+.ci-empty .btn { margin-top: 4px; }
+
+/* All cart buttons are pills in the design */
+.cd .btn, .cart .btn, .cart-sticky .btn { border-radius: 999px; }
+
+/* ---- Drawer ---- */
+.cd { position: fixed; inset: 0; z-index: 150; visibility: hidden; transition: visibility 0s .3s; }
+.cd.is-open { visibility: visible; transition: visibility 0s; }
+.cd__scrim { position: absolute; inset: 0; background: rgba(26, 20, 15, .45); opacity: 0; transition: opacity .3s; }
+.cd.is-open .cd__scrim { opacity: 1; }
+.cd__panel { position: absolute; top: 0; right: 0; width: 440px; max-width: 100vw; height: 100%; background: var(--bg-page); display: flex; flex-direction: column; transform: translateX(100%); transition: transform .3s cubic-bezier(.2, .8, .2, 1); }
+.cd.is-open .cd__panel { transform: none; }
+.cd__head { display: flex; align-items: center; justify-content: space-between; padding: 20px 24px; background: var(--bg-white); border-bottom: 1px solid var(--line); }
+.cd__title { font: 600 22px/1.2 var(--font-head); }
+.cd__close { font: 400 16px/1.5 var(--font-ui); padding: 4px; margin: -4px; }
+.cd__body { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 16px; padding: 18px 24px; }
+.cd__foot { display: flex; flex-direction: column; gap: 12px; padding: 16px 24px 24px; background: var(--bg-white); border-top: 1px solid var(--line); }
+.cd__foot[hidden], .cd__save[hidden] { display: none; }
+.cd__row { display: flex; justify-content: space-between; font: 400 16px/1.5 var(--font-ui); }
+.cd__row.t-small { font: 400 14px/1.45 var(--font-ui); }
+@media (prefers-reduced-motion: reduce) { .cd__panel, .cd__scrim { transition: none; } }

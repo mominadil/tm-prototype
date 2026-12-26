@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Threads &amp; More – clickable prototype</title>
+  <link rel="stylesheet" href="css/base.css">
+  <style>
+    .start { max-width: 1440px; margin: 0 auto; padding: 64px var(--pad-x) 96px; display: flex; flex-direction: column; gap: 32px; }
+    .start__intro { max-width: 720px; display: flex; flex-direction: column; gap: 14px; }
+    .tasks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+    .task { border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
+    .task--a { background: var(--butter); } .task--b { background: var(--mint); }
+    .task ol { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; }
+    .note { background: var(--white, #fff); border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px; max-width: 720px; }
+    @media (max-width: 899px) { .start { padding: 32px var(--pad-x) 56px; gap: 24px; } .tasks { grid-template-columns: 1fr; } .task { padding: 24px; } }
+  </style>
+</head>
+<body>
+  <div data-header></div>
+  <main class="start">
+    <div class="start__intro">
+      <p class="t-label c-accent">Clickable prototype · for testing</p>
+      <h1 class="t-h2">Try two things on the new Threads &amp; More website</h1>
+      <p class="t-base c-muted">This is a test version. Nothing is charged and no order is placed. Prices and products are samples. Please tell us anything that felt confusing.</p>
+    </div>
+    <div class="tasks">
+      <section class="task task--a">
+        <p class="t-label c-accent">Task 1</p>
+        <h2 class="t-h3">Buy the materials and video for a tutorial</h2>
+        <ol class="t-base">
+          <li>Open Tutorials &amp; Patterns.</li>
+          <li>Pick the Granny square backpack.</li>
+          <li>Watch the preview, choose a colourway and add the kit to your cart.</li>
+        </ol>
+        <a class="btn btn--primary" href="tutorials.html">Start task 1</a>
+      </section>
+      <section class="task task--b">
+        <p class="t-label c-sage">Task 2</p>
+        <h2 class="t-h3">Get everything to make a crochet bag</h2>
+        <ol class="t-base">
+          <li>Open Bundles.</li>
+          <li>Either add a ready-made bundle, or build your own kit step by step.</li>
+          <li>Finish all steps to unlock the bundle discount, then open your cart.</li>
+        </ol>
+        <a class="btn btn--primary" href="bundles.html">Start task 2</a>
+      </section>
+    </div>
+    <p class="note t-small c-muted">Links outside these two tasks (Yarn, Brands, account and so on) are not part of this test and will show a short message. <button class="u-underline" onclick="Cart.clear(); toast('Cart emptied. You can start again.')">Empty the cart and start again</button></p>
+  </main>
+  <div data-footer></div>
+  <script src="js/cart.js"></script>
+  <script src="js/cart-drawer.js"></script>
+  <script src="js/layout.js"></script>
+</body>
+</html>

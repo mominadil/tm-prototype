@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="54" height="18" viewBox="0 0 54 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Dots" clip-path="url(#clip0_0_333)">
+<circle id="Ellipse" cx="9" cy="9" r="8" fill="#E8A0B4" stroke-width="2" stroke="white"/>
+<circle id="Ellipse_2" cx="21" cy="9" r="8" fill="#F2A65A" stroke-width="2" stroke="white"/>
+<circle id="Ellipse_3" cx="33" cy="9" r="8" fill="#F4D06F" stroke-width="2" stroke="white"/>
+<circle id="Ellipse_4" cx="45" cy="9" r="8" fill="#F6EBDD" stroke-width="2" stroke="white"/>
+</g>
+<defs>
+<clipPath id="clip0_0_333">
+<rect width="54" height="18" fill="white"/>
+</clipPath>
+</defs>
+</svg>

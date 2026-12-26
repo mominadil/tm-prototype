@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bundles – Threads &amp; More</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/bundles.css">
+</head>
+<body data-nav="bundles">
+  <div data-header></div>
+  <main class="wrap">
+    <!-- Not in the Figma frame; kept small for navigation back to the test start page. -->
+    <nav class="crumbs t-small" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Bundles</span></nav>
+    <section class="bn-hero-wrap">
+      <div class="bn-hero">
+        <div class="bn-hero__copy">
+          <p class="t-label c-accent">Bundles</p>
+          <h1 class="bn-hero__title">Ready-made or build your own.</h1>
+          <p class="bn-hero__lede c-muted">
+            <span class="only-desk">Grab a ready-made bundle in one click, or build your own step by step. Either way, the bundle discount shows on the final bill.</span>
+            <span class="only-mob">Grab a ready-made bundle in one click, or build your own step by step. Bundle discount on the final bill.</span>
+          </p>
+        </div>
+        <div class="bn-steps">
+          <a class="bn-step bn-step--butter" href="#ready-made">
+            <span class="bn-step__num t-label">1</span>
+            <span class="bn-step__text">
+              <span class="bn-step__title">Ready-made bundles</span>
+              <span class="bn-step__sub t-small c-muted">Picked for you. Choose your colour, add to cart.</span>
+            </span>
+          </a>
+          <a class="bn-step bn-step--blush" href="#build-your-own">
+            <span class="bn-step__num t-label">2</span>
+            <span class="bn-step__text">
+              <span class="bn-step__title">Build your own bundle</span>
+              <span class="bn-step__sub t-small c-muted">Pick what you're making, then each part step by step</span>
+            </span>
+          </a>
+          <div class="bn-step bn-step--mint">
+            <span class="bn-step__num t-label">3</span>
+            <span class="bn-step__text">
+              <span class="bn-step__title"><span class="only-desk">Bundle discount at checkout</span><span class="only-mob">15% off every complete bundle</span></span>
+              <span class="bn-step__sub t-small c-muted">15% off every complete bundle</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bn-ready" id="ready-made">
+      <div class="bn-head">
+        <div class="bn-head__copy">
+          <p class="t-label c-sage">Ready-made bundles</p>
+          <h2 class="t-h2">Everything picked for you</h2>
+          <p class="bn-head__sub c-muted">
+            <span class="only-desk">Choose your yarn colour and add the whole bundle in one click. Want to swap a part? Tap Customise.</span>
+            <span class="only-mob">Choose your colour and add the whole bundle in one click.</span>
+          </p>
+        </div>
+        <p class="t-small c-muted only-desk">6 bundles · more coming soon</p>
+      </div>
+      <div class="bn-grid" data-ready-grid></div>
+    </section>
+
+    <section class="bn-build" id="build-your-own">
+      <div class="bn-head">
+        <div class="bn-head__copy">
+          <p class="t-label c-sage">Build your own</p>
+          <h2 class="t-h2">What are you making?</h2>
+          <p class="bn-head__sub c-muted">
+            <span class="only-desk">Tap a project, then pick each part step by step: yarn and colour, handles, base, rings, hook.</span>
+            <span class="only-mob">Tap a project, then pick each part step by step.</span>
+          </p>
+        </div>
+        <div class="bn-filters" role="group" aria-label="Filter projects">
+          <button class="bn-chip t-button is-on" data-filter="all" aria-pressed="true">All</button>
+          <button class="bn-chip t-button" data-filter="bags" aria-pressed="false">Bags</button>
+          <button class="bn-chip t-button" data-filter="toys" aria-pressed="false">Toys</button>
+          <button class="bn-chip t-button" data-filter="home" aria-pressed="false">Home decor</button>
+          <button class="bn-chip t-button" data-filter="wear" aria-pressed="false">Wearables</button>
+        </div>
+      </div>
+      <div class="bn-tiles" data-tile-grid></div>
+    </section>
+
+    <section class="bn-cross-wrap">
+      <div class="bn-cross">
+        <div class="bn-cross__text">
+          <p class="bn-cross__title">Rather start from a finished project?</p>
+          <p class="bn-cross__sub c-muted">
+            <span class="only-desk">Our tutorials show you how to make it and list the exact materials you need.</span>
+            <span class="only-mob">Tutorials list the exact materials you need.</span>
+          </p>
+        </div>
+        <a class="btn btn--primary bn-cross__btn" href="tutorials.html">Browse tutorials</a>
+      </div>
+    </section>
+  </main>
+  <div data-footer></div>
+  <script src="js/cart.js"></script>
+  <script src="js/cart-drawer.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/bundles.js"></script>
+</body>
+</html>
